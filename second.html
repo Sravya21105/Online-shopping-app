@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopping with me</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body{
+        background-color: whitesmoke;
+    }
+    h1{
+        text-align: center;
+    }
+    .onlineshopping{
+        max-width: 800px;
+        background-color: white;
+        margin:10px auto;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px 0 rgb(207, 203, 203);
+
+
+    }
+    .product{
+        display: flex;
+        justify-content: space-between;
+        border: 2px solid black;
+        padding: 10px;
+        border-radius: 5px;
+        align-items: center;
+        margin: 5px 0;
+    }
+    button{
+        background-color: rgb(52, 107, 210);
+        border: none;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover{
+        background-color: rgb(13, 72, 211);
+
+    }
+    h2{
+        margin: 10px 0;
+    }
+    #feedback{
+        /* text-align: right; */
+        position: fixed;
+        top:40px;
+        right: 50px;
+        padding: 10px;
+       background-color: rgba(240, 255, 240, 0.989);
+       display: none;
+       border-radius: 50px;
+       color: white;
+    }
+    #totalprices{
+        text-align:right;
+
+
+    }
+</style>
+<body>
+    <div class="onlineshopping">
+        <h1>Online Shopping</h1>
+        <p id="feedback"></p>
+        <h2>Avaiable products</h2>
+        <div id="productContainer">
+        <!-- <div class="product">
+            <p> Laptop -rs-20000</p>
+            <button> Add to Cart</button> -->
+        <!-- </div> -->
+        </div>
+        <h2>My Cart</h2>
+        <div id="cartcontainer">
+            <!-- <div class="product">
+                 <p> Laptop -rs-20000</p>
+                <button>Remove</button> -->
+            <!-- </div> -->
+
+        </div>
+        <h2 id="totalprices"></h2>
+        <h2>Actions</h2>
+        <button id="sortbyprice">Sort by Price</button>
+        <button id="clickli">Clear Cart</button>
+    </div>
+    <script src="Online.js">
+
+    </script>
+</body>
+</html>
